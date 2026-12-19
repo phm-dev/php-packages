@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-19T09:05:26Z",
+  "generated": "2026-12-19T09:11:33Z",
   "latest": {
     "8.4": "8.4.29",
     "8.2": "8.2.37",
@@ -11272,6 +11272,16 @@
             "php8.4-common (>= 8.4.16)"
           ],
           "url": "https://github.com/phm-dev/php-packages/releases/download/php-8.4.16/php8.4.16-redis6.3.0_darwin-arm64.tar.zst"
+        },
+        {
+          "name": "php8.4-protobuf",
+          "version": "5.37.1",
+          "php_version": "8.4.29",
+          "description": "protobuf extension for PHP 8.4",
+          "depends": [
+            "php8.4-common (>= 8.4.29)"
+          ],
+          "url": "https://github.com/phm-dev/php-packages/releases/download/php-8.4.29/php8.4.29-protobuf5.37.1_darwin-arm64.tar.zst"
         },
         {
           "name": "php8.4-protobuf",
